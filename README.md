@@ -29,4 +29,3 @@ Mini Kanban (React + Go) — entrega para o desafio técnico da Veritas.
 - Persistência: atualmente memória apenas — seria simples salvar em JSON.
 - Testes e Docker não incluídos (podem ser adicionados).
 - UI: design Material-ish pastel; pode melhorar com drag-and-drop e responsividade fina.
-# desafio-fullstack-veritas
